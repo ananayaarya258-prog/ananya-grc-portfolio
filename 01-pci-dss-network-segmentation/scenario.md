@@ -4,7 +4,7 @@
  
 ## The Scenario
 
-![ZenPay Networks current network architecture](01-pci-dss-network-segmentation/images/image1.png)
+![Zenpay Technologies](../images/image1.png)
 
 - **Company:** ZenPay Networks, an e-commerce platform provider
 - **Annual Card Transactions:** ~2.4 million
