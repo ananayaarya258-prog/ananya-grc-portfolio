@@ -3,7 +3,9 @@
 **PCI DSS** stands for **Payment Card Industry Data Security Standard**. It is a global security standard followed by all organizations that store, process, or transmit cardholder data, to protect personal card data from cybercriminals.
  
 ## The Scenario
- 
+
+![ZenPay Networks current network architecture](01-pci-dss-network-segmentation/image1/network-architecture.png)
+
 - **Company:** ZenPay Networks, an e-commerce platform provider
 - **Annual Card Transactions:** ~2.4 million
 - **Current State:** Pursuing PCI DSS v4.0 compliance
